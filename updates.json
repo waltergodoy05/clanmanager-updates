@@ -1,0 +1,16 @@
+{
+    "normal":  {
+                   "size":  873836,
+                   "sha256":  "dddef1b5f362ba6d687bc386ec2b132c6207da46ab5a321e0042216631fba017",
+                   "version":  "1.0.2",
+                   "downloadUrl":  "https://github.com/waltergodoy05/clanmanager-updates/releases/download/v1.0.2/clanmanager-1.0.2.jar",
+                   "changelog":  "Auto-actualizador en segundo plano compatible con Prism Reiniciar/Terminar."
+               },
+    "adaptada":  {
+                     "size":  873847,
+                     "sha256":  "1e20ee15364ec207f15e93568f1fab0e5e357122c0dd041bbd4e4236cfd831aa",
+                     "version":  "1.0.2",
+                     "downloadUrl":  "https://github.com/waltergodoy05/clanmanager-updates/releases/download/adaptada-v1.0.2/clanmanager-1.0.2-adaptada.jar",
+                     "changelog":  "Auto-actualizador en segundo plano compatible con Prism Reiniciar/Terminar."
+                 }
+}
