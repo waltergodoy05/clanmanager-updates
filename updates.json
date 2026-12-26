@@ -1,16 +1,16 @@
 {
     "normal":  {
-                   "size":  1487682,
-                   "sha256":  "159ce6e81c8b7da7fb049faf5d83caf95f52c7c606987dae906ba9755e64f193",
-                   "version":  "1.0.6",
-                   "downloadUrl":  "https://github.com/waltergodoy05/clanmanager-updates/releases/download/v1.0.6/clanmanager-1.0.6.jar",
-                   "changelog":  "Novedades v1.0.6: Nueva sección Addons (apagados por defecto), Ordenar Inventario + Bloquear Slots (Normal/Columnas/Filas, clic central), Buscador de Inventario 0 lag + Fijar (incluye Shulkers), HUD Armadura mejorado (modo Junto a Hotbar + alerta durabilidad baja), +280 Emojis a color (pixel-art, Memes, Pepes y 24 Pokémon), Timer de Legendarios, menú renovado con barra minimizable, 6 estilos de botones, ícono oficial y fixes en KDR, Drops y códigos CM2."
+                   "version":  "1.0.7",
+                   "downloadUrl":  "https://github.com/waltergodoy05/clanmanager-updates/releases/download/v1.0.7/clanmanager-1.0.7.jar",
+                   "size":  1549304,
+                   "sha256":  "718dfb14e395f00900855b15c23ef5f84242a25481f6e33b57e5104e162ffc5f",
+                   "changelog":  "Novedades v1.0.7: Crianza 2.0 (Asistente 3 fases con modelos 3D, Plan con bloqueo/sustitucion en vivo, HUD arrastrable e Historial), PC 2.0 (Cajas Virtuales, filtros HA/EV500+/EO/Dex con clic der excluir, Ctrl+Clic multi-seleccion y proteccion nativa), Favoritos en Raids, optimizacion masiva de FPS, perfiles de calidad, actualizador firmado Ed25519 y correcciones generales."
                },
     "adaptada":  {
-                     "size":  1487655,
-                     "sha256":  "79d1ee79d7fa57e1ed088eea0a8c6e1e26cb028c4de4e8def789370e93c22656",
-                     "version":  "1.0.6",
-                     "downloadUrl":  "https://github.com/waltergodoy05/clanmanager-updates/releases/download/adaptada-v1.0.6/clanmanager-1.0.6-adaptada.jar",
-                     "changelog":  "Novedades v1.0.6: Nueva sección Addons (apagados por defecto), Ordenar Inventario + Bloquear Slots (Normal/Columnas/Filas, clic central), Buscador de Inventario 0 lag + Fijar (incluye Shulkers), HUD Armadura mejorado (modo Junto a Hotbar + alerta durabilidad baja), +280 Emojis a color (pixel-art, Memes, Pepes y 24 Pokémon), Timer de Legendarios, menú renovado con barra minimizable, 6 estilos de botones, ícono oficial y fixes en KDR, Drops y códigos CM2."
+                     "version":  "1.0.7",
+                     "downloadUrl":  "https://github.com/waltergodoy05/clanmanager-updates/releases/download/adaptada-v1.0.7/clanmanager-1.0.7-adaptada.jar",
+                     "size":  1549277,
+                     "sha256":  "4f0e7db92441eaaf4804de9e6f5a629035ee73383d060bfefb223e121b32d122",
+                     "changelog":  "Novedades v1.0.7: Crianza 2.0 (Asistente 3 fases con modelos 3D, Plan con bloqueo/sustitucion en vivo, HUD arrastrable e Historial), PC 2.0 (Cajas Virtuales, filtros HA/EV500+/EO/Dex con clic der excluir, Ctrl+Clic multi-seleccion y proteccion nativa), Favoritos en Raids, optimizacion masiva de FPS, perfiles de calidad, actualizador firmado Ed25519 y correcciones generales."
                  }
 }
